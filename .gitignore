@@ -26,3 +26,9 @@ backend/static/
 *.mp4
 *.dmp
 reports/
+
+# No local do projeto (convencao _local) - nunca versionar
+_local/
+
+# Material pessoal de faculdade - nunca versionar
+atividade de faculdade/
